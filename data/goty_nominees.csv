@@ -1,0 +1,69 @@
+year,game,developer,publisher,winner,release_month,franchise_status,platform_at_launch,publisher_type,genre,studio_region
+2014,Dragon Age: Inquisition,BioWare,Electronic Arts,1,11,sequel,multiplatform,major_third_party,rpg,North America
+2014,Bayonetta 2,PlatinumGames,Nintendo,0,10,sequel,nintendo_exclusive,platform_holder,action,Japan
+2014,Dark Souls II,FromSoftware,Bandai Namco Games,0,3,sequel,multiplatform,major_third_party,rpg,Japan
+2014,Hearthstone,Blizzard Entertainment,Blizzard Entertainment,0,3,spin_off,pc_first,major_third_party,strategy,North America
+2014,Middle-earth: Shadow of Mordor,Monolith Productions,Warner Bros. Interactive Entertainment,0,9,spin_off,multiplatform,major_third_party,action,North America
+2015,The Witcher 3: Wild Hunt,CD Projekt Red,CD Projekt,1,5,sequel,multiplatform,major_third_party,rpg,Europe
+2015,Bloodborne,FromSoftware,Sony Computer Entertainment,0,3,new_ip,playstation_exclusive,platform_holder,rpg,Japan
+2015,Fallout 4,Bethesda Game Studios,Bethesda Softworks,0,11,sequel,multiplatform,major_third_party,rpg,North America
+2015,Metal Gear Solid V: The Phantom Pain,Kojima Productions,Konami,0,9,sequel,multiplatform,major_third_party,action,Japan
+2015,Super Mario Maker,Nintendo EAD,Nintendo,0,9,spin_off,nintendo_exclusive,platform_holder,platformer,Japan
+2016,Overwatch,Blizzard Entertainment,Blizzard Entertainment,1,5,new_ip,multiplatform,major_third_party,shooter,North America
+2016,Doom,id Software,Bethesda Softworks,0,5,sequel,multiplatform,major_third_party,shooter,North America
+2016,Inside,Playdead,Playdead,0,6,new_ip,xbox_exclusive,independent,puzzle_platformer,Europe
+2016,Titanfall 2,Respawn Entertainment,Electronic Arts,0,10,sequel,multiplatform,major_third_party,shooter,North America
+2016,Uncharted 4: A Thief's End,Naughty Dog,Sony Interactive Entertainment,0,5,sequel,playstation_exclusive,platform_holder,action,North America
+2017,The Legend of Zelda: Breath of the Wild,Nintendo EPD,Nintendo,1,3,sequel,nintendo_exclusive,platform_holder,action,Japan
+2017,Horizon Zero Dawn,Guerrilla Games,Sony Interactive Entertainment,0,2,new_ip,playstation_exclusive,platform_holder,action,Europe
+2017,Persona 5,P-Studio,Atlus,0,4,sequel,playstation_exclusive,major_third_party,rpg,Japan
+2017,PlayerUnknown's Battlegrounds,PUBG Corporation,PUBG Corporation,0,3,new_ip,pc_first,independent,shooter,Asia (other)
+2017,Super Mario Odyssey,Nintendo EPD,Nintendo,0,10,sequel,nintendo_exclusive,platform_holder,platformer,Japan
+2018,God of War,Santa Monica Studio,Sony Interactive Entertainment,1,4,sequel,playstation_exclusive,platform_holder,action,North America
+2018,Assassin's Creed Odyssey,Ubisoft Quebec,Ubisoft,0,10,sequel,multiplatform,major_third_party,rpg,North America
+2018,Celeste,Maddy Makes Games,Maddy Makes Games,0,1,new_ip,multiplatform,independent,platformer,North America
+2018,Marvel's Spider-Man,Insomniac Games,Sony Interactive Entertainment,0,9,new_ip,playstation_exclusive,platform_holder,action,North America
+2018,Monster Hunter: World,Capcom,Capcom,0,1,sequel,multiplatform,major_third_party,action,Japan
+2018,Red Dead Redemption 2,Rockstar Games,Rockstar Games,0,10,sequel,multiplatform,major_third_party,action,North America
+2019,Sekiro: Shadows Die Twice,FromSoftware,Activision,1,3,new_ip,multiplatform,major_third_party,action,Japan
+2019,Control,Remedy Entertainment,505 Games,0,8,new_ip,multiplatform,independent,action,Europe
+2019,Death Stranding,Kojima Productions,Sony Interactive Entertainment,0,11,new_ip,playstation_exclusive,platform_holder,action,Japan
+2019,Resident Evil 2,Capcom,Capcom,0,1,remake,multiplatform,major_third_party,horror,Japan
+2019,Super Smash Bros. Ultimate,Bandai Namco Studios / Sora Ltd.,Nintendo,0,12,sequel,nintendo_exclusive,platform_holder,fighting,Japan
+2019,The Outer Worlds,Obsidian Entertainment,Private Division,0,10,new_ip,multiplatform,major_third_party,rpg,North America
+2020,The Last of Us Part II,Naughty Dog,Sony Interactive Entertainment,1,6,sequel,playstation_exclusive,platform_holder,action,North America
+2020,Animal Crossing: New Horizons,Nintendo EPD,Nintendo,0,3,sequel,nintendo_exclusive,platform_holder,simulation,Japan
+2020,Doom Eternal,id Software,Bethesda Softworks,0,3,sequel,multiplatform,major_third_party,shooter,North America
+2020,Final Fantasy VII Remake,Square Enix,Square Enix,0,4,remake,playstation_exclusive,major_third_party,rpg,Japan
+2020,Ghost of Tsushima,Sucker Punch Productions,Sony Interactive Entertainment,0,7,new_ip,playstation_exclusive,platform_holder,action,North America
+2020,Hades,Supergiant Games,Supergiant Games,0,9,new_ip,multiplatform,independent,roguelike,North America
+2021,It Takes Two,Hazelight Studios,Electronic Arts,1,3,new_ip,multiplatform,major_third_party,platformer,Europe
+2021,Deathloop,Arkane Studios,Bethesda Softworks,0,9,new_ip,playstation_exclusive,major_third_party,shooter,Europe
+2021,Metroid Dread,MercurySteam,Nintendo,0,10,sequel,nintendo_exclusive,platform_holder,platformer,Europe
+2021,Psychonauts 2,Double Fine,Xbox Game Studios,0,8,sequel,multiplatform,platform_holder,platformer,North America
+2021,Ratchet & Clank: Rift Apart,Insomniac Games,Sony Interactive Entertainment,0,6,sequel,playstation_exclusive,platform_holder,action,North America
+2021,Resident Evil Village,Capcom,Capcom,0,5,sequel,multiplatform,major_third_party,horror,Japan
+2022,Elden Ring,FromSoftware,Bandai Namco Entertainment,1,2,new_ip,multiplatform,major_third_party,rpg,Japan
+2022,A Plague Tale: Requiem,Asobo Studio,Focus Entertainment,0,10,sequel,multiplatform,independent,action,Europe
+2022,God of War Ragnarök,Santa Monica Studio,Sony Interactive Entertainment,0,11,sequel,playstation_exclusive,platform_holder,action,North America
+2022,Horizon Forbidden West,Guerrilla Games,Sony Interactive Entertainment,0,2,sequel,playstation_exclusive,platform_holder,action,Europe
+2022,Stray,BlueTwelve Studio,Annapurna Interactive,0,7,new_ip,playstation_exclusive,independent,adventure,Europe
+2022,Xenoblade Chronicles 3,Monolith Soft,Nintendo,0,7,sequel,nintendo_exclusive,platform_holder,rpg,Japan
+2023,Baldur's Gate 3,Larian Studios,Larian Studios,1,8,sequel,pc_first,independent,rpg,Europe
+2023,Alan Wake 2,Remedy Entertainment,Epic Games Publishing,0,10,sequel,multiplatform,independent,horror,Europe
+2023,The Legend of Zelda: Tears of the Kingdom,Nintendo EPD,Nintendo,0,5,sequel,nintendo_exclusive,platform_holder,action,Japan
+2023,Marvel's Spider-Man 2,Insomniac Games,Sony Interactive Entertainment,0,10,sequel,playstation_exclusive,platform_holder,action,North America
+2023,Resident Evil 4,Capcom,Capcom,0,3,remake,multiplatform,major_third_party,horror,Japan
+2023,Super Mario Bros. Wonder,Nintendo EPD,Nintendo,0,10,sequel,nintendo_exclusive,platform_holder,platformer,Japan
+2024,Astro Bot,Team Asobi,Sony Interactive Entertainment,1,9,sequel,playstation_exclusive,platform_holder,platformer,Japan
+2024,Balatro,LocalThunk,Playstack,0,2,new_ip,multiplatform,independent,strategy,North America
+2024,Black Myth: Wukong,Game Science,Game Science,0,8,new_ip,playstation_exclusive,independent,action,China
+2024,Elden Ring: Shadow of the Erdtree,FromSoftware,Bandai Namco Entertainment,0,6,expansion,multiplatform,major_third_party,rpg,Japan
+2024,Final Fantasy VII Rebirth,Square Enix,Square Enix,0,2,remake,playstation_exclusive,major_third_party,rpg,Japan
+2024,Metaphor: ReFantazio,Studio Zero,Sega,0,10,new_ip,multiplatform,major_third_party,rpg,Japan
+2025,Clair Obscur: Expedition 33,Sandfall Interactive,Kepler Interactive,1,4,new_ip,multiplatform,independent,rpg,Europe
+2025,Death Stranding 2: On the Beach,Kojima Productions,Sony Interactive Entertainment,0,6,sequel,playstation_exclusive,platform_holder,action,Japan
+2025,Donkey Kong Bananza,Nintendo EPD,Nintendo,0,7,sequel,nintendo_exclusive,platform_holder,platformer,Japan
+2025,Hades II,Supergiant Games,Supergiant Games,0,9,sequel,multiplatform,independent,roguelike,North America
+2025,Hollow Knight: Silksong,Team Cherry,Team Cherry,0,9,sequel,multiplatform,independent,platformer,Australia
+2025,Kingdom Come: Deliverance II,Warhorse Studios,Deep Silver,0,2,sequel,multiplatform,major_third_party,rpg,Europe
